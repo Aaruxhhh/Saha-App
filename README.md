@@ -1,4 +1,6 @@
 # Saha (साहा) — because we all need a hand sometimes.  #
+Built by [Aarush Rawal](https://aaruxhhh.github.io/).
+
 ## What is this?  ##
 
 I built Saha (which basically means "together" or "with" in Sanskrit) because the way we help each
